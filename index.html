@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Executing...</title>
+    <style>
+        body {
+            background: black;
+            color: #00ff9c;
+            font-family: monospace;
+            padding: 20px;
+            font-size: 18px;
+        }
+        #final {
+            display: none;
+            text-align: center;
+            margin-top: 100px;
+            color: white;
+        }
+        button {
+            padding: 12px 25px;
+            margin: 10px;
+            border: none;
+            border-radius: 10px;
+            background: #00ff9c;
+            color: black;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div id="terminal"></div>
+
+<div id="final">
+    <h1>❤️ SYSTEM OVERRIDE ❤️</h1>
+    <p>You are my entire world, Abhi ❤️</p>
+    <h2>Will you be mine forever? 💍</h2>
+    <button onclick="yes()">YES 💕</button>
+    <button onclick="yes()">ALREADY YES 😭</button>
+</div>
+
+<script>
+const lines = [
+"> Initializing system...",
+"> Loading emotions...",
+"> Connecting to heart...",
+"> Connection established ❤️",
+"",
+"> Running Love.exe",
+"",
+"> Day count: 426",
+"> Status: Still falling for you, Abhi ❤️",
+"",
+"> Scanning memories...",
+"> Found: smiles, laughter, love 💕",
+"",
+"> Checking errors...",
+"> ERROR 404: Life without you not found",
+"",
+"> Updating system...",
+"> You became my peace, my happiness, my home",
+"",
+"> Final process running...",
+"> Asking the most important question..."
+];
+
+let i = 0;
+function typeLine() {
+    if (i < lines.length) {
+        document.getElementById("terminal").innerHTML += lines[i] + "<br>";
+        i++;
+        setTimeout(typeLine, 800);
+    } else {
+        setTimeout(() => {
+            document.getElementById("terminal").style.display = "none";
+            document.getElementById("final").style.display = "block";
+        }, 2000);
+    }
+}
+
+typeLine();
+
+function yes() {
+    document.body.innerHTML = `
+    <div style="text-align:center; margin-top:150px; color:white;">
+        <h1>You just made my life complete ❤️😭</h1>
+    </div>
+    `;
+    setInterval(createHeart, 200);
+}
+
+function createHeart() {
+    const heart = document.createElement("div");
+    heart.innerHTML = "❤️";
+    heart.style.position = "fixed";
+    heart.style.left = Math.random() * window.innerWidth + "px";
+    heart.style.top = "-20px";
+    heart.style.fontSize = "
